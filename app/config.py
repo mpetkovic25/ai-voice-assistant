@@ -8,7 +8,7 @@ class Settings(BaseSettings):
 
     llm_api_key: str = ""
     llm_base_url: str = "https://api.groq.com/openai/v1"
-    llm_model: str = "llama-3.1-8b-instant"
+    llm_model: str = "openai/gpt-oss-20b"
 
     whisper_model_size: str = "tiny"
     embedding_model_name: str = "all-MiniLM-L6-v2"
