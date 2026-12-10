@@ -36,6 +36,7 @@ async def health_check() -> HealthResponse:
         app_name=settings.app_name,
         version=settings.app_version,
         llm_configured=bool(settings.llm_api_key),
+        indexed_chunks=rag_service.total_chunks,
     )
 
 

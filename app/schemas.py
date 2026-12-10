@@ -7,6 +7,7 @@ class HealthResponse(BaseModel):
     app_name: str
     version: str
     llm_configured: bool
+    indexed_chunks: int
 
 
 
